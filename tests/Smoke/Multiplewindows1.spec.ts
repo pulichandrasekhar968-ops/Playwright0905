@@ -15,8 +15,8 @@ await page1.locator('//a[normalize-space()="OrangeHRM, Inc"]').click()
 const newPage = await pagePromise
 await expect(newPage).toHaveTitle("OrangeHRM: All in One HR Software for Businesses | OrangeHRM")
 
-await page1.waitForTimeout(3000)
-await newPage.waitForTimeout(3000)
+await page1.waitForTimeout(4000)
+await newPage.waitForTimeout(4000)
 
 await browser.close()
 
